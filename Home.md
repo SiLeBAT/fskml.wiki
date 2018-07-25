@@ -1,3 +1,3 @@
 Welcome to the fskml wiki!
 
-[FSKML URIS](uris.md)
+[FSKML URIS](https://github.com/SiLeBAT/fskml/wiki/uris)
