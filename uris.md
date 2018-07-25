@@ -1,3 +1,25 @@
+## Version 1.0.12
+
+File type | URI
+--------- | ---
+ZIP | http://purl.org/NET/mediatypes/application/zip
+TGZ | http://purl.org/NET/mediatypes/application/x-tgz
+TAR_GZ | http://purl.org/NET/mediatypes/application/x-tar.gz
+R | http://purl.org/NET/mediatypes/application/r
+PMF | http://purl.org/NET/mediatypes/application/x-pmf
+SBML | http://purl.org/NET/mediatypes/application/sbml+xml
+JSON | https://www.iana.org/assignments/media-types/application/json
+MATLAB | http://purl.org/NET/mediatypes/text/x-matlab
+PHP | http://purl.org/NET/mediatypes/text/x-php
+PLAIN | http://purl.org/NET/mediatypes/text/x-plain
+RData | http://purl.org/NET/mediatypes/text/x-RData
+CSV | https://www.iana.org/assignments/media-types/text/csv
+SEDML | https://identifiers.org/combine.specifications/sed-ml
+BMP | https://www.iana.org/assignments/media-types/image/bmp
+JPEG | https://www.iana.org/assignments/media-types/image/jpeg
+TIFF | https://www.iana.org/assignments/media-types/image/tiff
+PNG | http://purl.org/NET/mediatypes/image/png
+
 ## Version 1.0.11
 
 File type | URI
