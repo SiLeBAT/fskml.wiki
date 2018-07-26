@@ -15,6 +15,7 @@ PLAIN | http://purl.org/NET/mediatypes/text/x-plain
 RData | http://purl.org/NET/mediatypes/text/x-RData
 CSV | https://www.iana.org/assignments/media-types/text/csv
 SEDML | https://identifiers.org/combine.specifications/sed-ml
+PY | http://purl.org/NET/mediatypes/application/python
 BMP | https://www.iana.org/assignments/media-types/image/bmp
 JPEG | https://www.iana.org/assignments/media-types/image/jpeg
 TIFF | https://www.iana.org/assignments/media-types/image/tiff
